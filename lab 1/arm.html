@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        a=parseInt(prompt("enter number"))
+        temp=a
+        a1=a
+        count=0
+        res=0;
+
+        while(a>0){
+            count++
+            a=parseInt(a/10)
+        }
+        
+        while(temp>0){
+            hmm=copy%10
+            sum=sum+Math.pow(hmm,count)
+            temp=parseInt(temp/10)
+        }
+
+        if(sum=a1){
+            alert("armstrong")
+        }
+        else{
+            alert("not armstrong")
+        }
+
+    </script>
+</body>
+</html>

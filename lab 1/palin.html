@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        a=parseInt(prompt("enter number"))
+        original=a
+        sum=0
+        while(a>0){
+            temp=a%10
+            sum=sum*10+temp
+            a=parseInt(a/10)
+        }
+
+        if(sum==original){
+            alert("palindrome")
+        }
+        else{
+            alert("no palindrome")
+        }
+    </script>
+</body>
+</html>
