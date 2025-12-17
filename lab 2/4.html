@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        arr=[1,2,3,4,5,6,7,8,9,10]
+        copy=[0,...arr,12]
+
+        arr1=[1,5,4,7,8]
+        arr2=[2,4,8,9,4]
+
+        copy2=[...arr1,...arr2]
+        console.log(copy)
+        console.log(copy2)
+
+        hmm={
+            name:"RAM",
+            sem:"3"
+        }
+        hmm2={
+            hobby:"peace"
+        }
+        
+        let merge={...hmm,...hmm2}
+
+        console.log(merge)
+
+    </script>
+</body>
+</html>
